@@ -53,6 +53,10 @@
 
 <br>
 <br>additional info:
+<br>@xdauniversity Post Porting ClockworkMod Recovery to a New Device
+<br>http://xda-university.com/as-a-developer/porting-clockworkmod-recovery-to-a-new-device
+<br>@xdadevelopers Post: [GUIDE] Compile CWM Recovery
+<br>http://forum.xda-developers.com/showthread.php?t=1866545
 <br>@xdadevelopers Post: [DEV]How to compile TWRP touch recovery
 <br>http://forum.xda-developers.com/showthread.php?t=1943625
 <br>
