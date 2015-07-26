@@ -30,9 +30,9 @@
 <br>git init .
 <br>git remote add origin https://github.com/wladimir-tm4pda/android_device_PHICOMM_msm8610.git
 <br>git fetch origin
-<br>git checkout {desired-branch} #in this exmpl: cm-11.0
+<br>#git checkout {desired-branch} #in this exmpl: cm-11.0
 <br>git checkout cm-11.0
-<br>ls -la #ckeck
+<br>ls -la #check if device files is present
 <br>cd
 <br>cd cm-11.0
 <br>source build/envsetup.sh
@@ -53,7 +53,7 @@
 
 <br>
 <br>additional info:
-<br>@xdauniversity Post Porting ClockworkMod Recovery to a New Device
+<br>@xdauniversity Post: Porting ClockworkMod Recovery to a New Device
 <br>http://xda-university.com/as-a-developer/porting-clockworkmod-recovery-to-a-new-device
 <br>@xdadevelopers Post: [GUIDE] Compile CWM Recovery
 <br>http://forum.xda-developers.com/showthread.php?t=1866545
