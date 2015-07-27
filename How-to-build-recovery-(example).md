@@ -1,6 +1,4 @@
-
 ***
-
 <br>cd
 <br>mkdir -p ~/bin
 <br>curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
@@ -50,7 +48,6 @@
 <br>fastboot boot recovery.img
 <br>#for flash: fastboot flash recovery recovery.img
 ***
-
 <br>
 <br>additional info:
 <br>@xdauniversity Post: Porting ClockworkMod Recovery to a New Device
