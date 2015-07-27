@@ -18,7 +18,7 @@
 <br>#repo init -u https://github.com/omnirom/android.git -b android-4.4 2>&1 | tee -a sync.log
 <br>#sync repo
 <br>date && date >> sync.log && /usr/bin/time -f "Total time: %E" repo sync -j8 2>&1 | tee -a sync.log && date >> sync.log && date
-<br>##wait for about 1,5 hour on 100MB internet connection
+<br>##wait for about 1,5 hour on 100Mbps internet connection
 <br>#OPTIONAL:
 <br>##backup .repo (for maybe experiments on working sources;); for restore - remove all but .repo & archive && unpack && repo sync -l 
 <br>##
