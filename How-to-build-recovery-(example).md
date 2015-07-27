@@ -23,10 +23,10 @@
 <br>#OPTIONAL:
 <br>#backup .repo (for maybe experiments on working sources);
 <br>#/usr/bin/time -f "Total time: %E" 7z a -t7z -m0=Copy -mx=0 cm-12.0.mx0.dot.repo.7z .repo 2>&1 | tee -a cm-12.0.mx0.dot.repo.7z.arch.log
-<br>#move arhive to backup storage
-<br>#for restore here - remove all but .repo 
-<br>#and run sync repo 
-<br>#alternatively - create new folder && extract arhive into .repo && repo sync -l 
+<br>#move arhive (about 15-25GB) to backup storage;
+<br>#there are no need to compress '.repo' with compression; there are already 'pack' arhives;
+<br>#for restore here - remove all but .repo and run 'repo sync'; 
+<br>#alternatively - create new folder && extract arhive into .repo && run 'repo sync -l'
 <br>## "-l" -- syncs repo locally (without internet connection);
 <br>#clone device tree
 <br>mkdir -p /device/PHICOMM/msm8610
