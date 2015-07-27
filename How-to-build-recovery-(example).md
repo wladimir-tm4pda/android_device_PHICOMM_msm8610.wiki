@@ -54,8 +54,7 @@
 <br>fastboot boot recovery.img
 <br>#for flash: fastboot flash recovery recovery.img
 ***
-<br>
-<br>additional info:
+<br>**additional info:**
 <br>@xdauniversity Post: Porting ClockworkMod Recovery to a New Device
 <br>http://xda-university.com/as-a-developer/porting-clockworkmod-recovery-to-a-new-device
 <br>@xdadevelopers Post: [GUIDE] Compile CWM Recovery
