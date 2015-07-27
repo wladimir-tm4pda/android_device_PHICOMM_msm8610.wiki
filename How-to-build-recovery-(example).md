@@ -5,8 +5,8 @@
 <br>chmod a+x ~/bin/repo
 <br>echo "export PATH=~/bin:$PATH" >> ~/.bashrc
 <br>echo "export USE_CCACHE=1" >> ~/.bashrc
-<br>git config --global user.email {your.user.mail@github.com}
-<br>git config --global user.name {your user.name@gitgub.com}
+<br>git config --global user.email #{your.user.mail@github.com}
+<br>git config --global user.name #{your user.name@gitgub.com}
 <br>git config --global color.ui true
 <br>#check if all fine:
 <br>git config --global -l
@@ -16,11 +16,14 @@
 <br>repo init -u git://github.com/CyanogenMod/android.git -b cm-11.0 2>&1 | tee -a sync.log
 <br>#repo init -u git://github.com/CyanogenMod/android.git -b cm-10.2 2>&1 | tee -a sync.log
 <br>#repo init -u https://github.com/omnirom/android.git -b android-4.4 2>&1 | tee -a sync.log
+<br>#.. etc
 <br>#sync repo
 <br>date && date >> sync.log && /usr/bin/time -f "Total time: %E" repo sync -j8 2>&1 | tee -a sync.log && date >> sync.log && date
 <br>##wait for about 1,5 hour on 100Mbps internet connection
 <br>#OPTIONAL:
-<br>##backup .repo (for maybe experiments on working sources;); for restore - remove all but .repo & archive && unpack && repo sync -l 
+<br>#backup .repo (for maybe experiments on working sources);
+<br>#/usr/bin/time -f "Total time: %E" 7z a -t7z -m0=Copy -mx=0 cm-12.0.mx0.dot.repo.7z .repo 2>&1 | tee -a cm-12.0.mx0.dot.repo.7z.arch.log
+<br># for restore - remove all but .repo & archive && unpack && repo sync -l 
 <br>##
 <br>#clone device tree
 <br>mkdir -p /device/PHICOMM/msm8610
