@@ -21,6 +21,7 @@ commands:
 \# Everything is Ok
 \# Total time: 1:07:46  
 \# 37917712746 Jul 30 17:21 caf_msm8610_LNX.LA.3.5.1-09810-8x10.0_mx0.dot.repo.7z  
+
 *and backup archive to backup storage for future usage;*  
 
 *for restore locally:*  
