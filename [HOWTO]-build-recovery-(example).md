@@ -29,7 +29,7 @@
 <br>#alternatively - create new folder && extract arhive into .repo && run 'repo sync -l'
 <br>## "-l" -- syncs repo locally (without internet connection);
 <br>#clone device tree
-<br>mkdir -p /device/PHICOMM/msm8610
+<br>mkdir -p ./device/PHICOMM/msm8610
 <br>cd /device/PHICOMM/msm8610
 <br>git init .
 <br>git remote add origin https://github.com/wladimir-tm4pda/android_device_PHICOMM_msm8610.git
@@ -39,10 +39,10 @@
 <br>ls -la #check if device files is present
 <br>cd
 <br>cd cm-11.0
-<br>source build/envsetup.sh
+<br>source ./build/envsetup.sh
 <br>lunch cm_C230w-eng
 <br>#or lunch -- and select desired type of build
-<br>#lunch omni_C230w-eng
+<br>#lunch omni_C230w-eng - 4omni/TWRP
 <br>#run compiling
 <br>date && date >> make.log && /usr/bin/time -f "Total time: %E" make -j4 recoveryimage 2>&1 | tee -a make.log && date >> make.log && date
 <br>##wait for about 0.5 hour on intel core i5 (cm sources); on omni - more quickly ;)
