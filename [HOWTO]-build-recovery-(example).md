@@ -11,7 +11,7 @@
 <br>#check if all fine:
 <br>git config --global -l
 <br>#mkdir -p {desired-sources} #in this exmpl: cm-11.0
-<br>mkdir -p cm-11.0
+<br>mkdir -p ./cm-11.0
 <br>cd cm-11.0
 <br>repo init -u git://github.com/CyanogenMod/android.git -b cm-11.0 2>&1 | tee -a sync.log
 <br>#repo init -u git://github.com/CyanogenMod/android.git -b cm-10.2 2>&1 | tee -a sync.log
