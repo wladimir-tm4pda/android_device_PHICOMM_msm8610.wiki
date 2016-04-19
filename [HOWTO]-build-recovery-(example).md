@@ -30,7 +30,7 @@
 <br>## "-l" -- syncs repo locally (without internet connection);
 <br>#clone device tree
 <br>mkdir -p ./device/PHICOMM/msm8610
-<br>cd /device/PHICOMM/msm8610
+<br>cd ./device/PHICOMM/msm8610
 <br>git init .
 <br>git remote add origin https://github.com/wladimir-tm4pda/android_device_PHICOMM_msm8610.git
 <br>git fetch origin
